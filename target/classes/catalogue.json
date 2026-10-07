@@ -4337,7 +4337,7 @@
     "ITEMDESC": "ELOCTATE  1000IU                   1 VIL",
     "PACK": "1",
     "UNIT": "VIL",
-    "IGNORE": "FALSE",
+    "IGNORE": "TRUE",
     "CARTON": "1",
     "ALTERNATIVE": "FALSE",
     "MINIMUM": "17",
