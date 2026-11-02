@@ -7,6 +7,7 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.Set;
 import java.util.stream.Collectors;
+import java.time.temporal.TemporalAdjusters;
 
 import com.tabulaweb.model.CatalogueItem;
 import com.tabulaweb.model.Expiry;
@@ -146,7 +147,11 @@ public class TalabiyaProcessor {
                             } else {
                                 if (total >= 3) {
                                         if (m.getCurrentStock()/(m.getTotalOut()/3) < 0.9) {
-                                            if (expiryDate != null && expiryDate.isBefore(LocalDate.now().withDayOfMonth(31).plusMonths(2)) && expiryDate.isAfter(LocalDate.now().withDayOfMonth(31))) {
+                                            LocalDate today = LocalDate.now();
+                                            LocalDate endOfMonth = today.with(TemporalAdjusters.lastDayOfMonth());
+                                            LocalDate endOfTwoMonths = today.plusMonths(2).with(TemporalAdjusters.lastDayOfMonth());
+
+                                            if (expiryDate != null && expiryDate.isBefore(endOfTwoMonths) && expiryDate.isAfter(endOfMonth)) {
                                                 item.setTOTAL("[........]");
                                                 item.setNOTE("[NE]");
                                                 m.setDone(true);
