@@ -458,7 +458,7 @@
   {
     "NO.": "39",
     "ITEMNO": "6505020200378",
-    "ITEMDESC": "ALBUMIN HUMAN 20% 50ML              1BOT",
+    "ITEMDESC": "ALBUMIN HUMAN 20% 50ML (TAKEDA)            1 BOT",
     "PACK": "1",
     "UNIT": "BOT",
     "IGNORE": "TRUE",
@@ -3650,7 +3650,7 @@
   {
     "NO.": "305",
     "ITEMNO": "6505020203972",
-    "ITEMDESC": "DICLOFENAC SOD. 75MG/2ML  5 AMP",
+    "ITEMDESC": "DICLOFENAC SOD. 75MG/3ML(EPIFENAC)  5 AMP",
     "PACK": "5",
     "UNIT": "PKT",
     "IGNORE": "FALSE",
@@ -4574,7 +4574,7 @@
   {
     "NO.": "382",
     "ITEMNO": "6505020204705",
-    "ITEMDESC": "ESMOLOL HCL 100MG/10ML (BAXTER)    25VIL",
+    "ITEMDESC": "ESMOLOL HCL 100MG/10ML (EUGIA)    25VIL",
     "PACK": "25",
     "UNIT": "PKT",
     "IGNORE": "FALSE",
@@ -7250,7 +7250,7 @@
   {
     "NO.": "605",
     "ITEMNO": "6505020206931",
-    "ITEMDESC": "LASIX 20MG/2ML (SANOFI)             1AMP",
+    "ITEMDESC": "FUSIX 20MG/2ML (KSP)                 1AMP",
     "PACK": "1",
     "UNIT": "AMP",
     "IGNORE": "FALSE",
@@ -7382,7 +7382,7 @@
   {
     "NO.": "616",
     "ITEMNO": "6505020214438",
-    "ITEMDESC": "LEVOFLOXACIN (LEFLOCIN) 500MG/100ML 1BOT",
+    "ITEMDESC": "LEVOFLOXACIN 500MG/100ML 1 BAG",
     "PACK": "1",
     "UNIT": "BOT",
     "IGNORE": "FALSE",
@@ -9746,7 +9746,7 @@
   {
     "NO.": "813",
     "ITEMNO": "6505020209522",
-    "ITEMDESC": "POT. PHOSPHATE 15mM0L/5ML         25 VIL",
+    "ITEMDESC": "POT. PHOSPHATE 45mm0L/15ML         25 VIL",
     "PACK": "25",
     "UNIT": "PKT",
     "IGNORE": "FALSE",
@@ -12182,7 +12182,7 @@
   {
     "NO.": "1016",
     "ITEMNO": "6505020213872",
-    "ITEMDESC": "VIT. B6 100MG 2ML                100 AM",
+    "ITEMDESC": "VIT. B6 100MG/2ML (PYRIDOXINE) 100 AMP",
     "PACK": "100",
     "UNIT": "PKT",
     "IGNORE": "FALSE",
@@ -12194,7 +12194,7 @@
   {
     "NO.": "1017",
     "ITEMNO": "6505020213877",
-    "ITEMDESC": "VIT. B6 100MG/2ML                 10 AMP",
+    "ITEMDESC": "VIT. B6 100MG/2ML (PYRIDOXINE)  10 AMP",
     "PACK": "10",
     "UNIT": "PKT",
     "IGNORE": "FALSE",
@@ -15170,7 +15170,7 @@
   {
     "NO.": "1269",
     "ITEMNO": "6505020288881",
-    "ITEMDESC": "SMOFLIPID EMULSION 20% 100ML   1 BOT",
+    "ITEMDESC": "SMOFLIPID EMULSION 20% 100ML    1 BOT",
     "PACK": "1",
     "UNIT": "PKT",
     "IGNORE": "TRUE",
@@ -15517,7 +15517,7 @@
   {
     "NO.": "1298",
     "ITEMNO": "6505020201231",
-    "ITEMDESC": "NUMETA G16E 500ML LIPID EMULSION  1 BAG",
+    "ITEMDESC": "NUMETA G 16E 500ML LIPID EMULSION  1 BAG",
     "PACK": "1",
     "UNIT": "VIL",
     "IGNORE": "TRUE",
