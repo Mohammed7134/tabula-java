@@ -15460,6 +15460,7 @@
     "ITEMNO": "6505020205011",
     "ITEMDESC": "METOPROLOL TARTRATE 5MG/5ML 10VIL",
     "PACK": "10",
+    "UNIT": "VIL",
     "IGNORE": "FALSE",
     "CARTON": "10",
     "ALTERNATIVE": "FALSE",
@@ -15573,5 +15574,29 @@
     "ALTERNATIVE": "FALSE",
     "MINIMUM": "5",
     "MAXIMUM": "0"
+  },
+  {
+    "NO.": "1303",
+    "ITEMNO": "6505020214082",
+    "ITEMDESC": "L.A. ARTICAINE HCL EPINEPHRINE $% 50 CRG",
+    "PACK": "50",
+    "UNIT": "VIL",
+    "IGNORE": "FALSE",
+    "CARTON": "50",
+    "ALTERNATIVE": "FALSE",
+    "MINIMUM": "50",
+    "MAXIMUM": "1000"
+  },
+  {
+    "NO.": "1304",
+    "ITEMNO": "6505020212341",
+    "ITEMDESC": "STERILE SODIUM HYALURONATE 50ML",
+    "PACK": "1",
+    "UNIT": "PKT",
+    "IGNORE": "FALSE",
+    "CARTON": "1",
+    "ALTERNATIVE": "FALSE",
+    "MINIMUM": "30",
+    "MAXIMUM": "120"
   }
 ]
